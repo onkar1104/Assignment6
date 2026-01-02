@@ -1,0 +1,80 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #0f2027, #203a43, #2c5364);
+  font-family: "Segoe UI", sans-serif;
+  color: #fff;
+}
+
+/* ===== Loader Wrapper ===== */
+.loader-wrapper {
+  text-align: center;
+}
+
+.loader-wrapper h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.loader-wrapper p {
+  font-size: 18px;
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+
+/* ===== Loader Bar ===== */
+.loader {
+  width: 360px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
+}
+
+.progress {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(
+    90deg,
+    #ff512f,
+    #f09819,
+    #56ab2f,
+    #00c6ff
+  );
+  animation: load 4s ease-in-out infinite;
+  border-radius: 50px;
+}
+
+/* ===== Animation ===== */
+@keyframes load {
+  0% {
+    width: 0%;
+  }
+  50% {
+    width: 80%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .loader {
+    width: 260px;
+  }
+
+  .loader-wrapper h1 {
+    font-size: 28px;
+  }
+}
